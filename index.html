@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Bell Verde</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- PORTADA -->
+<!-- ========================= -->
+
+<div class="portada">
+
+    <h1>Hotel Bell Verde</h1>
+
+    <p>
+        Descansa rodeado de elegancia y naturaleza
+    </p>
+
+    <a href="#inicio" class="btn">
+        Entrar al Sitio
+    </a>
+
+</div>
+
+<!-- ========================= -->
+<!-- HEADER -->
+<!-- ========================= -->
+
+<header id="inicio">
+
+    <div class="logo">
+        Hotel Bell Verde
+    </div>
+
+    <ul class="menu">
+
+        <li><a href="#sobre">Sobre Nosotros</a></li>
+
+        <li><a href="#servicios">Servicios</a></li>
+
+        <li><a href="#habitaciones">Habitaciones</a></li>
+
+        <li><a href="#galeria">Galería</a></li>
+
+        <li><a href="#contacto">Contacto</a></li>
+
+    </ul>
+
+</header>
+
+<!-- ========================= -->
+<!-- SOBRE -->
+<!-- ========================= -->
+
+<section id="sobre">
+
+    <h2 class="titulo">
+        Sobre Nosotros
+    </h2>
+
+    <div class="sobre">
+
+        <p>
+            Hotel Bell Verde ofrece lujo,
+            comodidad y una experiencia única
+            con habitaciones premium, spa,
+            piscina climatizada y atención 24/7.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- SERVICIOS -->
+<!-- ========================= -->
+
+<section id="servicios">
+
+    <h2 class="titulo">
+        Nuestros Servicios
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>WiFi Gratis</h3>
+            <p>Internet de alta velocidad.</p>
+        </div>
+
+        <div class="card">
+            <h3>Piscina</h3>
+            <p>Piscina climatizada premium.</p>
+        </div>
+
+        <div class="card">
+            <h3>Spa</h3>
+            <p>Masajes y relajación.</p>
+        </div>
+
+        <div class="card">
+            <h3>Restaurante</h3>
+            <p>Comida gourmet internacional.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- HABITACIONES -->
+<!-- ========================= -->
+
+<section id="habitaciones">
+
+    <h2 class="titulo">
+        Habitaciones
+    </h2>
+
+    <div class="habitaciones">
+
+        <!-- HABITACION 1 -->
+
+        <div class="habitacion">
+
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+
+            <div class="habitacion-info">
+
+                <h3>Habitación Deluxe</h3>
+
+                <p>
+                    Elegancia y comodidad premium.
+                </p>
+
+                <br>
+
+                <strong>L 1,800 / noche</strong>
+
+                <br>
+
+                <button onclick="abrirModal('modal1')">
+                    Ver Información
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- HABITACION 2 -->
+
+        <div class="habitacion">
+
+            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a">
+
+            <div class="habitacion-info">
+
+                <h3>Habitación Premium</h3>
+
+                <p>
+                    Ideal para familias.
+                </p>
+
+                <br>
+
+                <strong>L 2,600 / noche</strong>
+
+                <br>
+
+                <button onclick="abrirModal('modal2')">
+                    Ver Información
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- HABITACION 3 -->
+
+        <div class="habitacion">
+
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267">
+
+            <div class="habitacion-info">
+
+                <h3>Suite de Lujo</h3>
+
+                <p>
+                    Jacuzzi y balcón privado.
+                </p>
+
+                <br>
+
+                <strong>L 3,900 / noche</strong>
+
+                <br>
+
+                <button onclick="abrirModal('modal3')">
+                    Ver Información
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- GALERIA -->
+<!-- ========================= -->
+
+<section id="galeria">
+
+    <h2 class="titulo">
+        Galería
+    </h2>
+
+    <div class="galeria">
+
+        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb">
+
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+
+        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa">
+
+        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd">
+
+        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461">
+
+        <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c">
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONTACTO -->
+<!-- ========================= -->
+
+<section id="contacto">
+
+    <h2 class="titulo">
+        Contáctanos
+    </h2>
+
+    <div class="contacto">
+
+        <form>
+
+            <input type="text" placeholder="Nombre">
+
+            <input type="email" placeholder="Correo">
+
+            <input type="tel" placeholder="Teléfono">
+
+            <textarea placeholder="Escribe tu mensaje"></textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+    <p>
+        Hotel Bell Verde © 2026
+    </p>
+
+</footer>
+
+<!-- ========================= -->
+<!-- WHATSAPP -->
+<!-- ========================= -->
+
+<a href="#" class="whatsapp">
+💬
+</a>
+
+<!-- ========================= -->
+<!-- MODALES -->
+<!-- ========================= -->
+
+<!-- MODAL 1 -->
+
+<div class="modal" id="modal1">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar"
+        onclick="cerrarModal('modal1')">
+        &times;
+        </span>
+
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+
+        <h2>Habitación Deluxe</h2>
+
+        <p>
+            Disfruta de:
+        </p>
+
+        <ul>
+
+            <li>Cama Queen Size</li>
+
+            <li>WiFi Gratis</li>
+
+            <li>TV Inteligente</li>
+
+            <li>Vista al jardín</li>
+
+            <li>Desayuno incluido</li>
+
+        </ul>
+
+        <br>
+
+        <h3>L 1,800 / noche</h3>
+
+    </div>
+
+</div>
+
+<!-- MODAL 2 -->
+
+<div class="modal" id="modal2">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar"
+        onclick="cerrarModal('modal2')">
+        &times;
+        </span>
+
+        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a">
+
+        <h2>Habitación Premium</h2>
+
+        <p>
+            Incluye:
+        </p>
+
+        <ul>
+
+            <li>2 camas matrimoniales</li>
+
+            <li>Mini bar</li>
+
+            <li>Vista panorámica</li>
+
+            <li>Servicio a la habitación</li>
+
+            <li>WiFi premium</li>
+
+        </ul>
+
+        <br>
+
+        <h3>L 2,600 / noche</h3>
+
+    </div>
+
+</div>
+
+<!-- MODAL 3 -->
+
+<div class="modal" id="modal3">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar"
+        onclick="cerrarModal('modal3')">
+        &times;
+        </span>
+
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267">
+
+        <h2>Suite de Lujo</h2>
+
+        <p>
+            Experiencia VIP:
+        </p>
+
+        <ul>
+
+            <li>Jacuzzi privado</li>
+
+            <li>Balcón exclusivo</li>
+
+            <li>Cama King Size</li>
+
+            <li>Champagne de bienvenida</li>
+
+            <li>Acceso VIP al Spa</li>
+
+        </ul>
+
+        <br>
+
+        <h3>L 3,900 / noche</h3>
+
+    </div>
+
+</div>
+
+<script>
+
+/* ========================= */
+/* FUNCIONES MODALES */
+/* ========================= */
+
+function abrirModal(id){
+
+    document.getElementById(id).style.display = "flex";
+}
+
+function cerrarModal(id){
+
+    document.getElementById(id).style.display = "none";
+}
+
+/* ========================= */
+/* CERRAR MODAL AL DAR CLICK */
+/* AFUERA */
+/* ========================= */
+
+window.onclick = function(event){
+
+    let modales = document.querySelectorAll(".modal");
+
+    modales.forEach(function(modal){
+
+        if(event.target == modal){
+
+            modal.style.display = "none";
+        }
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
